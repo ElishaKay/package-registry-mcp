@@ -74,6 +74,10 @@ The config file is typically located at:
 
 After adding the configuration, restart Claude Desktop.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/artmann-package-registry-mcp).
+
 ## Features
 
 - Search NPM packages
